@@ -131,7 +131,7 @@ footer {
   <header class="hero">
     <div class="badge">Read-only · WEEX · Auto-updated · No credentials</div>
     <h1 id="title">策略业绩公开页 · New money club</h1>
-    <p class="sub" id="subtitle">只读展示 WEEX 账户 New money club 接入以来的汇总收益率、盈亏与历史策略明细。不含 UID、API Key。</p>
+    <p class="sub" id="subtitle">只读展示 WEEX 账户 New money club 的策略明细与整体盈亏。本金自 2026-11-29 起重新起算，此前成交不计入。不含 UID、API Key。</p>
     <div class="meta">
       <span>交易所 <strong>WEEX</strong></span>
       <span>时区 <strong>Asia/Shanghai</strong></span>
@@ -360,6 +360,7 @@ footer {
   function renderMeta(data) {
     document.title = data.title_cn || data.title || document.title;
     $('title').textContent = data.title_cn || data.title || '策略业绩公开页 · New money club';
+    if (data.subtitle_cn) $('subtitle').textContent = data.subtitle_cn;
     $('generated').textContent = data.generated_at || '—';
     $('disclaimer').textContent = data.disclaimer || '';
     $('notes').innerHTML = (data.notes_public || []).map(n => `<li>${n}</li>`).join('');

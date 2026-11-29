@@ -1,25 +1,25 @@
 {
   "title": "Strategy Performance · New money club",
   "title_cn": "策略业绩公开页 · New money club",
-  "generated_at": "2026-11-14T00:03:18+08:00",
+  "generated_at": "2026-11-29T16:42:28+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "Public display name: New money club; ordinal ①/#1. No UIDs, API keys, or internal env names.",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 ETH多@1964.92、BTC多@69304.6、LINK多@10.369；现货无策略仓",
+  "position_status": "合约 LINK空@9.222、XAU空@3661.40；现货无策略仓",
   "scope": {
     "accounts": "1",
     "exchange": "WEEX",
-    "note_cn": "仅 WEEX bot 管理账户 New money club；序号 ①；本金=用户指定最新权益基准；策略自 2026-11-05 17:00+08 起算"
+    "note_cn": "仅 WEEX bot 管理账户 New money club；序号 ①；本金自 2026-11-29 起重新起算，此前成交不计入；本金=本次现场读取的当前权益"
   },
   "totals": {
-    "equity": 27235.9,
-    "principal": 100011.72,
-    "net_pnl": -72775.82,
-    "return_pct": -72.7673,
-    "n_strategies": 21,
-    "strategy_net_u": -44984.2643,
-    "wins": 8,
-    "losses": 13,
+    "equity": 100062.88,
+    "principal": 100062.88,
+    "net_pnl": 0.0,
+    "return_pct": 0.0,
+    "n_strategies": 0,
+    "strategy_net_u": 0.0,
+    "wins": 0,
+    "losses": 0,
     "flats": 0
   },
   "accounts": [
@@ -28,643 +28,52 @@
       "label": "①",
       "label_plain": "1",
       "display_name": "New money club",
-      "days": 9,
-      "equity": 27235.9,
-      "principal": 100011.72,
-      "pnl": -72775.82,
-      "rate_pct": -72.7673,
-      "onboard": "2026-11-05",
-      "n_strat": 21,
-      "net_u": -44984.2643,
-      "wins": 8,
-      "losses": 13
+      "days": 0,
+      "equity": 100062.88,
+      "principal": 100062.88,
+      "pnl": 0.0,
+      "rate_pct": 0.0,
+      "onboard": "2026-11-29",
+      "n_strat": 0,
+      "net_u": 0.0,
+      "wins": 0,
+      "losses": 0
     }
   ],
-  "strategies": [
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 70906.2,
-      "close_px": 68788.7,
-      "pct": -2.9863,
-      "net_sum": -3619.3315,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-13 09:08",
-      "close_t": "11-13 11:51",
-      "open_full": "2026-11-13 09:08:01",
-      "close_full": "2026-11-13 11:51:12",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -3619.3315
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 73224.6,
-      "close_px": 68788.70000732118,
-      "pct": -6.0579,
-      "net_sum": -18497.0478,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 23:59",
-      "close_t": "11-13 11:51",
-      "open_full": "2026-11-10 23:59:04",
-      "close_full": "2026-11-13 11:51:12",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -18497.0478
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "base": "ETH",
-      "side": "long",
-      "side_cn": "多",
-      "label": "ETH多",
-      "open_px": 2007.45,
-      "close_px": 1948.53000204304,
-      "pct": -2.9351,
-      "net_sum": -1794.2611,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-13 09:07",
-      "close_t": "11-13 11:23",
-      "open_full": "2026-11-13 09:07:38",
-      "close_full": "2026-11-13 11:23:15",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -1794.2611
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "base": "ETH",
-      "side": "long",
-      "side_cn": "多",
-      "label": "ETH多",
-      "open_px": 2061.33,
-      "close_px": 1948.53,
-      "pct": -5.4722,
-      "net_sum": -3448.3226,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 21:35",
-      "close_t": "11-13 11:23",
-      "open_full": "2026-11-10 21:35:30",
-      "close_full": "2026-11-13 11:23:15",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -3448.3226
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 74506.5,
-      "close_px": 73069.5,
-      "pct": -1.9287,
-      "net_sum": -1488.7143,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 16:35",
-      "close_t": "11-10 23:42",
-      "open_full": "2026-11-10 16:35:00",
-      "close_full": "2026-11-10 23:42:13",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -1488.7143
-      }
-    },
-    {
-      "symbol": "LINKUSDT",
-      "base": "LINK",
-      "side": "long",
-      "side_cn": "多",
-      "label": "LINK多",
-      "open_px": 10.659,
-      "close_px": 10.185,
-      "pct": -4.4469,
-      "net_sum": -3005.9956,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 16:35",
-      "close_t": "11-10 23:40",
-      "open_full": "2026-11-10 16:35:57",
-      "close_full": "2026-11-10 23:40:34",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -3005.9956
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 74.689,
-      "close_px": 73.321,
-      "pct": -1.8316,
-      "net_sum": -1795.6693,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 16:06",
-      "close_t": "11-10 22:58",
-      "open_full": "2026-11-10 16:06:45",
-      "close_full": "2026-11-10 22:58:02",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -1795.6693
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "base": "ETH",
-      "side": "long",
-      "side_cn": "多",
-      "label": "ETH多",
-      "open_px": 2115.42,
-      "close_px": 2028.670001143877,
-      "pct": -4.1008,
-      "net_sum": -3891.5576,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 16:06",
-      "close_t": "11-10 21:30",
-      "open_full": "2026-11-10 16:06:43",
-      "close_full": "2026-11-10 21:30:26",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -3891.5576
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 75.013,
-      "close_px": 75.19800000000001,
-      "pct": 0.2466,
-      "net_sum": 113.8405,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 00:57",
-      "close_t": "11-10 07:04",
-      "open_full": "2026-11-10 00:57:41",
-      "close_full": "2026-11-10 07:04:57",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 113.8405
-      }
-    },
-    {
-      "symbol": "LINKUSDT",
-      "base": "LINK",
-      "side": "long",
-      "side_cn": "多",
-      "label": "LINK多",
-      "open_px": 10.664,
-      "close_px": 10.615,
-      "pct": -0.4595,
-      "net_sum": -425.7152,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 01:46",
-      "close_t": "11-10 03:54",
-      "open_full": "2026-11-10 01:46:10",
-      "close_full": "2026-11-10 03:54:09",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -425.7152
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 74840.0,
-      "close_px": 75005.0,
-      "pct": 0.2205,
-      "net_sum": 136.5439,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-10 01:07",
-      "close_t": "11-10 03:44",
-      "open_full": "2026-11-10 01:07:46",
-      "close_full": "2026-11-10 03:44:25",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 136.5439
-      }
-    },
-    {
-      "symbol": "LINKUSDT",
-      "base": "LINK",
-      "side": "long",
-      "side_cn": "多",
-      "label": "LINK多",
-      "open_px": 10.744,
-      "close_px": 10.455,
-      "pct": -2.6899,
-      "net_sum": -2663.1946,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-08 12:57",
-      "close_t": "11-09 05:47",
-      "open_full": "2026-11-08 12:57:56",
-      "close_full": "2026-11-09 05:47:59",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -2663.1946
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 78.121,
-      "close_px": 75.31299999999999,
-      "pct": -3.5944,
-      "net_sum": -3693.2917,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-07 20:10",
-      "close_t": "11-09 05:44",
-      "open_full": "2026-11-07 20:10:06",
-      "close_full": "2026-11-09 05:44:53",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -3693.2917
-      }
-    },
-    {
-      "symbol": "LINKUSDT",
-      "base": "LINK",
-      "side": "long",
-      "side_cn": "多",
-      "label": "LINK多",
-      "open_px": 10.845,
-      "close_px": 10.793000000000001,
-      "pct": -0.4795,
-      "net_sum": -587.0596,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-07 20:38",
-      "close_t": "11-07 22:03",
-      "open_full": "2026-11-07 20:38:07",
-      "close_full": "2026-11-07 22:03:50",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -587.0596
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 77.78,
-      "close_px": 78.081,
-      "pct": 0.387,
-      "net_sum": 140.9661,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 23:35",
-      "close_t": "11-07 01:36",
-      "open_full": "2026-11-06 23:35:52",
-      "close_full": "2026-11-07 01:36:35",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 140.9661
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 75017.2,
-      "close_px": 75310.99995455233,
-      "pct": 0.3916,
-      "net_sum": 278.7199,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 23:05",
-      "close_t": "11-06 23:36",
-      "open_full": "2026-11-06 23:05:02",
-      "close_full": "2026-11-06 23:36:00",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 278.7199
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "base": "ETH",
-      "side": "long",
-      "side_cn": "多",
-      "label": "ETH多",
-      "open_px": 2211.92,
-      "close_px": 2217.7200000000003,
-      "pct": 0.2622,
-      "net_sum": 135.0627,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 23:05",
-      "close_t": "11-06 23:08",
-      "open_full": "2026-11-06 23:05:43",
-      "close_full": "2026-11-06 23:08:40",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 135.0627
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 77.908,
-      "close_px": 78.083,
-      "pct": 0.2246,
-      "net_sum": 56.5559,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 13:40",
-      "close_t": "11-06 21:31",
-      "open_full": "2026-11-06 13:40:57",
-      "close_full": "2026-11-06 21:31:24",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 56.5559
-      }
-    },
-    {
-      "symbol": "ETHUSDT",
-      "base": "ETH",
-      "side": "long",
-      "side_cn": "多",
-      "label": "ETH多",
-      "open_px": 2227.35,
-      "close_px": 2233.7299985748896,
-      "pct": 0.2864,
-      "net_sum": 165.3094,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 13:40",
-      "close_t": "11-06 21:13",
-      "open_full": "2026-11-06 13:40:59",
-      "close_full": "2026-11-06 21:13:10",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 165.3094
-      }
-    },
-    {
-      "symbol": "BTCUSDT",
-      "base": "BTC",
-      "side": "long",
-      "side_cn": "多",
-      "label": "BTC多",
-      "open_px": 75685.7,
-      "close_px": 75888.5,
-      "pct": 0.268,
-      "net_sum": 132.8705,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-06 13:50",
-      "close_t": "11-06 21:04",
-      "open_full": "2026-11-06 13:50:26",
-      "close_full": "2026-11-06 21:04:32",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": 132.8705
-      }
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "base": "HYPE",
-      "side": "long",
-      "side_cn": "多",
-      "label": "HYPE多",
-      "open_px": 82.2,
-      "close_px": 80.122,
-      "pct": -2.528,
-      "net_sum": -1233.9723,
-      "result": "loss",
-      "result_cn": "亏",
-      "reason": "",
-      "n_legs": 1,
-      "open_t": "11-05 20:06",
-      "close_t": "11-05 23:02",
-      "open_full": "2026-11-05 20:06:11",
-      "close_full": "2026-11-05 23:02:21",
-      "accounts": [
-        1
-      ],
-      "accounts_label": [
-        "①"
-      ],
-      "by_acc": {
-        "1": -1233.9723
-      }
-    }
-  ],
+  "strategies": [],
   "positions": {
-    "updated_at": "2026-11-14T00:03:18+08:00",
+    "updated_at": "2026-11-29T16:42:28+08:00",
     "futures": [
       {
-        "symbol": "ETH",
-        "cost": 1964.92,
-        "side": "long",
-        "side_cn": "多"
-      },
-      {
-        "symbol": "BTC",
-        "cost": 69304.6,
-        "side": "long",
-        "side_cn": "多"
-      },
-      {
         "symbol": "LINK",
-        "cost": 10.369,
-        "side": "long",
-        "side_cn": "多"
+        "cost": 9.222,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "XAU",
+        "cost": 3661.4,
+        "side": "short",
+        "side_cn": "空"
       }
     ],
     "spot": [],
-    "rule": "strategy holdings only (not incidental wallet balances)"
+    "rule": "strategy holdings only (not incidental wallet balances); only positions opened on/after 2026-11-29 00:00 Asia/Shanghai"
   },
   "notes_public": [
     "WEEX copy-trading lead account: New money club.",
-    "Principal baseline reset to latest equity on 2026-11-05 per user.",
-    "Closed strategies from copy trader historyOrders since 2026-11-05 17:00 Asia/Shanghai.",
-    "Daily refresh (Asia/Shanghai)."
+    "本金自 2026-11-29 起重新起算，此前成交不计入。",
+    "本金按 2026-11-29 16:42:28（Asia/Shanghai）现场权益锁定为 100062.88 U。",
+    "已平策略仅计入 2026-11-29 00:00（Asia/Shanghai）及之后平仓的策略。",
+    "当前策略合约仓为今日及之后开仓的策略持仓：LINK 空、XAU 空。现货无策略仓。不展示仓位数量、UID 与密钥。",
+    "天数自 2026-11-29（Asia/Shanghai）起算。",
+    "每日刷新（Asia/Shanghai）。"
   ],
   "source_files": [
     "live WEEX REST /capi/v3/account/balance",
     "live WEEX REST /capi/v3/account/position/allPosition",
     "live WEEX REST /capi/v3/copy/trader/historyOrders",
     "live WEEX REST /capi/v3/copy/trader/openOrders"
-  ]
+  ],
+  "subtitle_cn": "只读展示 WEEX 账户 New money club 的策略明细与整体盈亏。本金自 2026-11-29 起重新起算，此前成交不计入。不含 UID、API Key。"
 }
