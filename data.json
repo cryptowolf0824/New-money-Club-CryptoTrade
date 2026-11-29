@@ -1,25 +1,25 @@
 {
   "title": "Strategy Performance · New money club",
   "title_cn": "策略业绩公开页 · New money club",
-  "generated_at": "2026-11-29T16:42:28+08:00",
+  "generated_at": "2026-11-29T17:05:08+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "Public display name: New money club; ordinal ①/#1. No UIDs, API keys, or internal env names.",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 LINK空@9.222、XAU空@3661.40；现货无策略仓",
+  "position_status": "合约无策略仓；现货无策略仓",
   "scope": {
     "accounts": "1",
     "exchange": "WEEX",
-    "note_cn": "仅 WEEX bot 管理账户 New money club；序号 ①；本金自 2026-11-29 起重新起算，此前成交不计入；本金=本次现场读取的当前权益"
+    "note_cn": "仅 WEEX bot 管理账户 New money club；序号 ①；本金自 2026-11-29 起重新起算，此前成交不计入；本金锁定为 2026-11-29T16:42:28+08:00 的 100062.88"
   },
   "totals": {
-    "equity": 100062.88,
+    "equity": 100020.42,
     "principal": 100062.88,
-    "net_pnl": 0.0,
-    "return_pct": 0.0,
-    "n_strategies": 0,
-    "strategy_net_u": 0.0,
-    "wins": 0,
-    "losses": 0,
+    "net_pnl": -42.46,
+    "return_pct": -0.04,
+    "n_strategies": 2,
+    "strategy_net_u": 21.8664,
+    "wins": 1,
+    "losses": 1,
     "flats": 0
   },
   "accounts": [
@@ -29,34 +29,78 @@
       "label_plain": "1",
       "display_name": "New money club",
       "days": 0,
-      "equity": 100062.88,
+      "equity": 100020.42,
       "principal": 100062.88,
-      "pnl": 0.0,
-      "rate_pct": 0.0,
+      "pnl": -42.46,
+      "rate_pct": -0.04,
       "onboard": "2026-11-29",
-      "n_strat": 0,
-      "net_u": 0.0,
-      "wins": 0,
-      "losses": 0
+      "n_strat": 2,
+      "net_u": 21.8664,
+      "wins": 1,
+      "losses": 1
     }
   ],
-  "strategies": [],
-  "positions": {
-    "updated_at": "2026-11-29T16:42:28+08:00",
-    "futures": [
-      {
-        "symbol": "LINK",
-        "cost": 9.222,
-        "side": "short",
-        "side_cn": "空"
-      },
-      {
-        "symbol": "XAU",
-        "cost": 3661.4,
-        "side": "short",
-        "side_cn": "空"
+  "strategies": [
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 9.222,
+      "close_px": 9.1899,
+      "pct": 0.3481,
+      "net_sum": 49.429,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 14:15",
+      "close_t": "11-29 16:54",
+      "open_full": "2026-11-29 14:15:36",
+      "close_full": "2026-11-29 16:54:57",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": 49.429
       }
-    ],
+    },
+    {
+      "symbol": "XAUUSDT",
+      "base": "XAU",
+      "side": "short",
+      "side_cn": "空",
+      "label": "XAU空",
+      "open_px": 3661.4,
+      "close_px": 3662.43,
+      "pct": -0.0281,
+      "net_sum": -27.5626,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 16:30",
+      "close_t": "11-29 16:54",
+      "open_full": "2026-11-29 16:30:19",
+      "close_full": "2026-11-29 16:54:58",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -27.5626
+      }
+    }
+  ],
+  "positions": {
+    "updated_at": "2026-11-29T17:05:08+08:00",
+    "futures": [],
     "spot": [],
     "rule": "strategy holdings only (not incidental wallet balances); only positions opened on/after 2026-11-29 00:00 Asia/Shanghai"
   },
@@ -64,16 +108,14 @@
     "WEEX copy-trading lead account: New money club.",
     "本金自 2026-11-29 起重新起算，此前成交不计入。",
     "本金按 2026-11-29 16:42:28（Asia/Shanghai）现场权益锁定为 100062.88 U。",
-    "已平策略仅计入 2026-11-29 00:00（Asia/Shanghai）及之后平仓的策略。",
-    "当前策略合约仓为今日及之后开仓的策略持仓：LINK 空、XAU 空。现货无策略仓。不展示仓位数量、UID 与密钥。",
+    "已平策略仅计入 2026-11-29 00:00（Asia/Shanghai）及之后平仓的策略。今日已平：LINK 空、XAU 空。",
+    "当前无策略合约仓，现货无策略仓。不展示仓位数量、UID 与密钥。",
+    "账户净盈亏相对锁定本金；各策略净盈亏为开仓至平仓（含手续费），两列口径不同。",
     "天数自 2026-11-29（Asia/Shanghai）起算。",
     "每日刷新（Asia/Shanghai）。"
   ],
   "source_files": [
-    "live WEEX REST /capi/v3/account/balance",
-    "live WEEX REST /capi/v3/account/position/allPosition",
-    "live WEEX REST /capi/v3/copy/trader/historyOrders",
-    "live WEEX REST /capi/v3/copy/trader/openOrders"
+    "live WEEX read-only snapshot"
   ],
   "subtitle_cn": "只读展示 WEEX 账户 New money club 的策略明细与整体盈亏。本金自 2026-11-29 起重新起算，此前成交不计入。不含 UID、API Key。"
 }
