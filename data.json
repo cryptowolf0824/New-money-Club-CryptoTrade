@@ -1,25 +1,25 @@
 {
   "title": "Strategy Performance · New money club",
   "title_cn": "策略业绩公开页 · New money club",
-  "generated_at": "2026-11-29T17:05:08+08:00",
+  "generated_at": "2026-12-01T00:22:46+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "Public display name: New money club; ordinal ①/#1. No UIDs, API keys, or internal env names.",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约无策略仓；现货无策略仓",
+  "position_status": "合约 NVDA空@149.27、MSFT空@497.07、BTC空@60260.22、XAU空@3672.41、ETH空@1647.05、LINK空@9.075478；现货无策略仓",
   "scope": {
     "accounts": "1",
     "exchange": "WEEX",
     "note_cn": "仅 WEEX bot 管理账户 New money club；序号 ①；本金自 2026-11-29 起重新起算，此前成交不计入；本金锁定为 2026-11-29T16:42:28+08:00 的 100062.88"
   },
   "totals": {
-    "equity": 100020.42,
+    "equity": 96384.6,
     "principal": 100062.88,
-    "net_pnl": -42.46,
-    "return_pct": -0.04,
-    "n_strategies": 2,
-    "strategy_net_u": 21.8664,
-    "wins": 1,
-    "losses": 1,
+    "net_pnl": -3678.28,
+    "return_pct": -3.68,
+    "n_strategies": 31,
+    "strategy_net_u": -5084.5019,
+    "wins": 4,
+    "losses": 27,
     "flats": 0
   },
   "accounts": [
@@ -28,16 +28,16 @@
       "label": "①",
       "label_plain": "1",
       "display_name": "New money club",
-      "days": 0,
-      "equity": 100020.42,
+      "days": 2,
+      "equity": 96384.6,
       "principal": 100062.88,
-      "pnl": -42.46,
-      "rate_pct": -0.04,
+      "pnl": -3678.28,
+      "rate_pct": -3.68,
       "onboard": "2026-11-29",
-      "n_strat": 2,
-      "net_u": 21.8664,
-      "wins": 1,
-      "losses": 1
+      "n_strat": 31,
+      "net_u": -5084.5019,
+      "wins": 4,
+      "losses": 27
     }
   ],
   "strategies": [
@@ -50,7 +50,7 @@
       "open_px": 9.222,
       "close_px": 9.1899,
       "pct": 0.3481,
-      "net_sum": 49.429,
+      "net_sum": 48.6809,
       "result": "win",
       "result_cn": "盈",
       "reason": "",
@@ -66,7 +66,7 @@
         "①"
       ],
       "by_acc": {
-        "1": 49.429
+        "1": 48.6809
       }
     },
     {
@@ -78,7 +78,7 @@
       "open_px": 3661.4,
       "close_px": 3662.43,
       "pct": -0.0281,
-      "net_sum": -27.5626,
+      "net_sum": -27.5589,
       "result": "loss",
       "result_cn": "亏",
       "reason": "",
@@ -94,28 +94,882 @@
         "①"
       ],
       "by_acc": {
-        "1": -27.5626
+        "1": -27.5589
+      }
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "base": "NVDA",
+      "side": "short",
+      "side_cn": "空",
+      "label": "NVDA空",
+      "open_px": 149.08,
+      "close_px": 150.91,
+      "pct": -1.2275,
+      "net_sum": -267.7083,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 19:00",
+      "close_t": "11-29 20:41",
+      "open_full": "2026-11-29 19:00:16",
+      "close_full": "2026-11-29 20:41:18",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -267.7083
+      }
+    },
+    {
+      "symbol": "GOOGLUSDT",
+      "base": "GOOGL",
+      "side": "short",
+      "side_cn": "空",
+      "label": "GOOGL空",
+      "open_px": 276.38,
+      "close_px": 279.0,
+      "pct": -0.948,
+      "net_sum": -212.4977,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 18:15",
+      "close_t": "11-29 21:25",
+      "open_full": "2026-11-29 18:15:18",
+      "close_full": "2026-11-29 21:25:23",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -212.4977
+      }
+    },
+    {
+      "symbol": "GOOGLUSDT",
+      "base": "GOOGL",
+      "side": "short",
+      "side_cn": "空",
+      "label": "GOOGL空",
+      "open_px": 276.36,
+      "close_px": 279.0,
+      "pct": -0.9553,
+      "net_sum": -212.497,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 18:15",
+      "close_t": "11-29 21:25",
+      "open_full": "2026-11-29 18:15:19",
+      "close_full": "2026-11-29 21:25:23",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -212.497
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 59932.03,
+      "close_px": 59636.88,
+      "pct": 0.4925,
+      "net_sum": 76.7321,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 21:30",
+      "close_t": "11-29 22:12",
+      "open_full": "2026-11-29 21:30:18",
+      "close_full": "2026-11-29 22:12:27",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": 76.7321
+      }
+    },
+    {
+      "symbol": "XAUUSDT",
+      "base": "XAU",
+      "side": "short",
+      "side_cn": "空",
+      "label": "XAU空",
+      "open_px": 3662.11,
+      "close_px": 3669.38,
+      "pct": -0.1985,
+      "net_sum": -61.6957,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 20:00",
+      "close_t": "11-29 22:12",
+      "open_full": "2026-11-29 20:00:21",
+      "close_full": "2026-11-29 22:12:28",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -61.6957
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1657.47,
+      "close_px": 1653.53,
+      "pct": 0.2377,
+      "net_sum": 25.6569,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 21:30",
+      "close_t": "11-29 22:12",
+      "open_full": "2026-11-29 21:30:17",
+      "close_full": "2026-11-29 22:12:29",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": 25.6569
+      }
+    },
+    {
+      "symbol": "MSFTUSDT",
+      "base": "MSFT",
+      "side": "short",
+      "side_cn": "空",
+      "label": "MSFT空",
+      "open_px": 494.84,
+      "close_px": 496.96,
+      "pct": -0.4284,
+      "net_sum": -101.3166,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 19:45",
+      "close_t": "11-29 22:13",
+      "open_full": "2026-11-29 19:45:25",
+      "close_full": "2026-11-29 22:13:07",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -101.3166
+      }
+    },
+    {
+      "symbol": "MSFTUSDT",
+      "base": "MSFT",
+      "side": "short",
+      "side_cn": "空",
+      "label": "MSFT空",
+      "open_px": 495.16,
+      "close_px": 496.96,
+      "pct": -0.3635,
+      "net_sum": -101.2736,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 20:30",
+      "close_t": "11-29 22:13",
+      "open_full": "2026-11-29 20:30:21",
+      "close_full": "2026-11-29 22:13:07",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -101.2736
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 59839.08,
+      "close_px": 60180.05,
+      "pct": -0.5698,
+      "net_sum": -136.6263,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 23:03",
+      "close_t": "11-30 01:13",
+      "open_full": "2026-11-29 23:03:31",
+      "close_full": "2026-11-30 01:13:01",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -136.6263
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 59839.06,
+      "close_px": 60180.05,
+      "pct": -0.5698,
+      "net_sum": -135.7309,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 23:03",
+      "close_t": "11-30 01:13",
+      "open_full": "2026-11-29 23:03:32",
+      "close_full": "2026-11-30 01:13:01",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -135.7309
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 91.9847,
+      "close_px": 93.3707,
+      "pct": -1.5068,
+      "net_sum": -323.3368,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 00:00",
+      "close_t": "11-30 02:15",
+      "open_full": "2026-11-30 00:00:37",
+      "close_full": "2026-11-30 02:15:36",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -323.3368
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1656.04,
+      "close_px": 1671.23,
+      "pct": -0.9172,
+      "net_sum": -206.0248,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-29 23:03",
+      "close_t": "11-30 02:16",
+      "open_full": "2026-11-29 23:03:29",
+      "close_full": "2026-11-30 02:16:45",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -206.0248
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 60036.8,
+      "close_px": 60880.78,
+      "pct": -1.4058,
+      "net_sum": -303.0096,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 01:15",
+      "close_t": "11-30 02:28",
+      "open_full": "2026-11-30 01:15:24",
+      "close_full": "2026-11-30 02:28:46",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -303.0096
+      }
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "base": "NVDA",
+      "side": "short",
+      "side_cn": "空",
+      "label": "NVDA空",
+      "open_px": 149.99,
+      "close_px": 150.79,
+      "pct": -0.5334,
+      "net_sum": -128.7979,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 06:15",
+      "close_t": "11-30 06:55",
+      "open_full": "2026-11-30 06:15:47",
+      "close_full": "2026-11-30 06:55:46",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -128.7979
+      }
+    },
+    {
+      "symbol": "XAUUSDT",
+      "base": "XAU",
+      "side": "short",
+      "side_cn": "空",
+      "label": "XAU空",
+      "open_px": 3663.0,
+      "close_px": 3703.91,
+      "pct": -1.1168,
+      "net_sum": -245.5927,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 05:45",
+      "close_t": "11-30 07:25",
+      "open_full": "2026-11-30 05:45:49",
+      "close_full": "2026-11-30 07:25:02",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -245.5927
+      }
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 9.130073,
+      "close_px": 9.152161,
+      "pct": -0.2419,
+      "net_sum": -183.4637,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 05:16",
+      "close_t": "11-30 07:38",
+      "open_full": "2026-11-30 05:16:00",
+      "close_full": "2026-11-30 07:38:00",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -183.4637
+      }
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 9.026475,
+      "close_px": 9.152161,
+      "pct": -1.3924,
+      "net_sum": -185.6977,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 06:15",
+      "close_t": "11-30 07:38",
+      "open_full": "2026-11-30 06:15:46",
+      "close_full": "2026-11-30 07:38:00",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -185.6977
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 92.8311,
+      "close_px": 91.9292,
+      "pct": 0.9715,
+      "net_sum": 172.2068,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 03:30",
+      "close_t": "11-30 08:12",
+      "open_full": "2026-11-30 03:30:34",
+      "close_full": "2026-11-30 08:12:55",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": 172.2068
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 60298.58,
+      "close_px": 60143.5,
+      "pct": 0.2572,
+      "net_sum": -130.7305,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 04:30",
+      "close_t": "11-30 08:52",
+      "open_full": "2026-11-30 04:30:42",
+      "close_full": "2026-11-30 08:52:17",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -130.7305
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 59340.53,
+      "close_px": 60143.5,
+      "pct": -1.3532,
+      "net_sum": -132.7205,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 05:45",
+      "close_t": "11-30 08:52",
+      "open_full": "2026-11-30 05:45:50",
+      "close_full": "2026-11-30 08:52:17",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -132.7205
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1651.49,
+      "close_px": 1667.91,
+      "pct": -0.9943,
+      "net_sum": -220.4961,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 05:15",
+      "close_t": "11-30 09:15",
+      "open_full": "2026-11-30 05:15:59",
+      "close_full": "2026-11-30 09:15:56",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -220.4961
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1649.84,
+      "close_px": 1666.67,
+      "pct": -1.0201,
+      "net_sum": -225.933,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 09:45",
+      "close_t": "11-30 10:31",
+      "open_full": "2026-11-30 09:45:32",
+      "close_full": "2026-11-30 10:31:56",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -225.933
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 91.1769,
+      "close_px": 93.2539,
+      "pct": -2.278,
+      "net_sum": -476.8545,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 09:30",
+      "close_t": "11-30 11:46",
+      "open_full": "2026-11-30 09:30:40",
+      "close_full": "2026-11-30 11:46:00",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -476.8545
+      }
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "base": "NVDA",
+      "side": "short",
+      "side_cn": "空",
+      "label": "NVDA空",
+      "open_px": 149.49,
+      "close_px": 150.91,
+      "pct": -0.9499,
+      "net_sum": -212.1852,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 09:45",
+      "close_t": "11-30 13:00",
+      "open_full": "2026-11-30 09:45:33",
+      "close_full": "2026-11-30 13:00:31",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -212.1852
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1651.26,
+      "close_px": 1666.88,
+      "pct": -0.9459,
+      "net_sum": -211.254,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 17:45",
+      "close_t": "11-30 18:55",
+      "open_full": "2026-11-30 17:45:31",
+      "close_full": "2026-11-30 18:55:37",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -211.254
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 91.9652,
+      "close_px": 93.0692,
+      "pct": -1.2005,
+      "net_sum": -262.0174,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 17:15",
+      "close_t": "11-30 20:51",
+      "open_full": "2026-11-30 17:15:37",
+      "close_full": "2026-11-30 20:51:21",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -262.0174
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1654.85,
+      "close_px": 1668.07,
+      "pct": -0.7989,
+      "net_sum": -181.9433,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 20:30",
+      "close_t": "11-30 20:52",
+      "open_full": "2026-11-30 20:30:44",
+      "close_full": "2026-11-30 20:52:58",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -181.9433
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 91.6834,
+      "close_px": 92.88,
+      "pct": -1.3051,
+      "net_sum": -282.2052,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 22:15",
+      "close_t": "11-30 22:30",
+      "open_full": "2026-11-30 22:15:47",
+      "close_full": "2026-11-30 22:30:51",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -282.2052
+      }
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "AAVE空",
+      "open_px": 91.8529,
+      "close_px": 92.8494,
+      "pct": -1.0849,
+      "net_sum": -238.6107,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "11-30 23:15",
+      "close_t": "12-01 00:18",
+      "open_full": "2026-11-30 23:15:42",
+      "close_full": "2026-12-01 00:18:28",
+      "accounts": [
+        1
+      ],
+      "accounts_label": [
+        "①"
+      ],
+      "by_acc": {
+        "1": -238.6107
       }
     }
   ],
   "positions": {
-    "updated_at": "2026-11-29T17:05:08+08:00",
-    "futures": [],
+    "updated_at": "2026-12-01T00:22:46+08:00",
+    "futures": [
+      {
+        "symbol": "NVDA",
+        "cost": 149.27,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "MSFT",
+        "cost": 497.07,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "BTC",
+        "cost": 60260.22,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "XAU",
+        "cost": 3672.41,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "ETH",
+        "cost": 1647.05,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "LINK",
+        "cost": 9.075478,
+        "side": "short",
+        "side_cn": "空"
+      }
+    ],
     "spot": [],
     "rule": "strategy holdings only (not incidental wallet balances); only positions opened on/after 2026-11-29 00:00 Asia/Shanghai"
   },
   "notes_public": [
     "WEEX copy-trading lead account: New money club.",
     "本金自 2026-11-29 起重新起算，此前成交不计入。",
-    "本金按 2026-11-29 16:42:28（Asia/Shanghai）现场权益锁定为 100062.88 U。",
-    "已平策略仅计入 2026-11-29 00:00（Asia/Shanghai）及之后平仓的策略。今日已平：LINK 空、XAU 空。",
-    "当前无策略合约仓，现货无策略仓。不展示仓位数量、UID 与密钥。",
-    "账户净盈亏相对锁定本金；各策略净盈亏为开仓至平仓（含手续费），两列口径不同。",
-    "天数自 2026-11-29（Asia/Shanghai）起算。",
-    "每日刷新（Asia/Shanghai）。"
+    "Principal locked at 100062.88 from the 2026-11-29T16:42:28+08:00 live USDT balance read. Equity is the live USDT equity at generated_at from /capi/v3/account/balance: balance=95625.32584721 plus unrealizePnl=759.27515 equals 96384.60099721 (availableBalance=83713.18584021). On this venue balance excludes floating PnL, so equity uses balance+unrealizePnl. Public figures rounded to 2 decimals.",
+    "Closed strategies since 2026-11-29 00:00 Asia/Shanghai: LINK short closed 2026-11-29 16:54:57 at 9.1899; XAU short closed 2026-11-29 16:54:58 at 3662.43; NVDA short closed 2026-11-29 20:41:18 at 150.91; GOOGL short closed 2026-11-29 21:25:23 at 279.0; GOOGL short closed 2026-11-29 21:25:23 at 279.0; BTC short closed 2026-11-29 22:12:27 at 59636.88; XAU short closed 2026-11-29 22:12:28 at 3669.38; ETH short closed 2026-11-29 22:12:29 at 1653.53; MSFT short closed 2026-11-29 22:13:07 at 496.96; MSFT short closed 2026-11-29 22:13:07 at 496.96; BTC short closed 2026-11-30 01:13:01 at 60180.05; BTC short closed 2026-11-30 01:13:01 at 60180.05; AAVE short closed 2026-11-30 02:15:36 at 93.3707; ETH short closed 2026-11-30 02:16:45 at 1671.23; BTC short closed 2026-11-30 02:28:46 at 60880.78; NVDA short closed 2026-11-30 06:55:46 at 150.79; XAU short closed 2026-11-30 07:25:02 at 3703.91; LINK short closed 2026-11-30 07:38:00 at 9.152161; LINK short closed 2026-11-30 07:38:00 at 9.152161; AAVE short closed 2026-11-30 08:12:55 at 91.9292; BTC short closed 2026-11-30 08:52:17 at 60143.5; BTC short closed 2026-11-30 08:52:17 at 60143.5; ETH short closed 2026-11-30 09:15:56 at 1667.91; ETH short closed 2026-11-30 10:31:56 at 1666.67; AAVE short closed 2026-11-30 11:46:00 at 93.2539; NVDA short closed 2026-11-30 13:00:31 at 150.91; ETH short closed 2026-11-30 18:55:37 at 1666.88; AAVE short closed 2026-11-30 20:51:21 at 93.0692; ETH short closed 2026-11-30 20:52:58 at 1668.07; AAVE short closed 2026-11-30 22:30:51 at 92.88; AAVE short closed 2026-12-01 00:18:28 at 92.8494. Current strategy futures: NVDA short @149.27; MSFT short @497.07; BTC short @60260.22; XAU short @3672.41; ETH short @1647.05; LINK short @9.075478. No spot strategy holdings. Size/UID/keys omitted.",
+    "Account net PnL is versus the locked 16:42 principal. Per-strategy net is from entry to close, including fees. These two figures use different windows and are not the same.",
+    "Days counted from 2026-11-29 Asia/Shanghai.",
+    "Daily refresh (Asia/Shanghai)."
   ],
   "source_files": [
-    "live WEEX read-only snapshot"
-  ],
-  "subtitle_cn": "只读展示 WEEX 账户 New money club 的策略明细与整体盈亏。本金自 2026-11-29 起重新起算，此前成交不计入。不含 UID、API Key。"
+    "live WEEX REST /capi/v3/account/balance",
+    "live WEEX REST /capi/v3/account/position/allPosition",
+    "live WEEX REST /capi/v3/copy/trader/historyOrders",
+    "live WEEX REST /capi/v3/copy/trader/openOrders",
+    "live WEEX REST /capi/v3/userTrades",
+    "live WEEX REST /capi/v3/order/history",
+    "live WEEX REST /capi/v3/openOrders",
+    "live WEEX REST /capi/v3/openAlgoOrders"
+  ]
 }
